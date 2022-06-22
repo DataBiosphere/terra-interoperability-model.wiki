@@ -8,11 +8,17 @@ Added types to Activities.
 Restrictions on DataModality
 
 * Any DataSet should have at least one DataModality assigned. 
-
 * Any Activity, AlignmentActivity, AnalysisActivity, AssayActivity, BioSampleDissociationActivity, ExperimentActivity, HistopathologyActivity, LibraryPreparationActivity, NucleusIsolationActivity, SampleTreatmentActivity, SequencingActivity, SingleCellAssignment, SingleCellIsolationActivity, VariantCallingActivity should have at least one DataModality.
-
 * Any File, AlignmentFile, SequenceFile, VariantCallSetFile should have at least one DataModality.
 
-* Add DonorTreatmentActivity.
+Add DonorTreatmentActivity.
+
+* This Activity specifically applies to Donors, rather than BioSamples.
+* hasMedication and hasDose properties added to describe Medications.
+* hasTreatmentOutcome property to describe the results of the Activity.
+
+Changed the range on hasPlatformID from Donor/HumanDonor to SequencingActivity.
+
+
 
 
