@@ -17,7 +17,16 @@ Add DonorTreatmentActivity.
 * hasMedication and hasDose properties added to describe Medications.
 * hasTreatmentOutcome property to describe the results of the Activity.
 
+SampleTreatmentActivity for procedures applied to BioSamples.
+
 Changed the range on hasPlatformID from Donor/HumanDonor to SequencingActivity.
+
+Fix properties on File to be more specific.
+* hasAlignedFragments, hasDuplicateFragments, hasEstimatedLibrarySize, hasFragments for AlignmentFile
+* hasVariantCall maps VariantCallSetFile to VariantCall
+* hasVariantReference maps VariantCall to a string reference
+
+
 
 
 
