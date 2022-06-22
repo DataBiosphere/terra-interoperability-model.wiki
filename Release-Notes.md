@@ -1,4 +1,4 @@
-Release notes v2.1
+# Release notes v2.1
 
 Added types to Activities. 
 
@@ -26,7 +26,14 @@ Fix properties on File to be more specific.
 * hasVariantCall maps VariantCallSetFile to VariantCall
 * hasVariantReference maps VariantCall to a string reference
 
+Fix OBIAssay_subset to be consistent with other imports.
 
+Remove OntologyReference class, now use `xsd:anyURI`
+
+Model Phenotypes.
+* hasPhenotype DatatypeProperty on Diagnosis
+* hasPhenotypeDescription DatatypeProperty on Diagnosis
+* hasPhenopacket DatatypeProperty on Diagnosis
 
 
 
